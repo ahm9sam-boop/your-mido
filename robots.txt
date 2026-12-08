@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahm9sam-boop.github.io/your-mido/sitemap.xml
