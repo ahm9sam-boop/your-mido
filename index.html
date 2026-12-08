@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ميدو | مساعد ذكي على تيليجرام</title>
+<meta name="description" content="ميدو بوت تيليجرام: مساعد ذكي تجاوبه في أي وقت، وقسم للطالب فيه تلخيص محاضرات وجدول مذاكرة وعداد امتحانات، وخدمات يومية زي أسعار العملات والطقس والترجمة.">
+<link rel="canonical" href="https://ahm9sam-boop.github.io/your-mido/">
+<meta name="theme-color" content="#120d33">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ميدو | مساعد ذكي على تيليجرام">
+<meta property="og:description" content="مساعد ذكي، وقسم للطالب، وخدمات يومية.. كله في بوت واحد على تيليجرام.">
+<meta property="og:url" content="https://ahm9sam-boop.github.io/your-mido/">
+<meta property="og:image" content="https://ahm9sam-boop.github.io/your-mido/mido-menu.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237c5cff'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='sans-serif'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg1:#120d33; --bg2:#1d1250; --card:rgba(255,255,255,.07);
+    --line:rgba(255,255,255,.12); --txt:#f4f2ff; --dim:#b9b3d6;
+    --violet:#7c5cff; --cyan:#4cc9f0;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;
+    background:radial-gradient(120% 70% at 50% 0%, #2a1a6b 0%, var(--bg2) 45%, var(--bg1) 100%);
+    color:var(--txt); line-height:1.7; min-height:100vh;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:28px 18px 56px}
+  header{text-align:center;padding-top:8px}
+  .logo{
+    width:76px;height:76px;border-radius:24px;margin:0 auto 14px;
+    display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:800;
+    background:linear-gradient(135deg,var(--violet),var(--cyan));
+    box-shadow:0 14px 34px rgba(124,92,255,.45);
+  }
+  h1{font-size:30px;margin:0 0 6px;letter-spacing:-.3px}
+  .tag{color:var(--dim);font-size:16px;margin:0 auto;max-width:420px}
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    margin:22px auto 8px;max-width:420px;
+    background:linear-gradient(135deg,#2aabee,#229ed9);
+    color:#fff;text-decoration:none;font-weight:800;font-size:18px;
+    padding:16px 20px;border-radius:18px;
+    box-shadow:0 12px 28px rgba(34,158,217,.35);
+  }
+  .cta:active{transform:translateY(1px)}
+  .hint{text-align:center;color:var(--dim);font-size:13px;margin:0}
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 6px}
+  .shots figure{margin:0}
+  .shots img{
+    width:100%;height:auto;display:block;border-radius:18px;
+    border:1px solid var(--line);box-shadow:0 14px 30px rgba(0,0,0,.35);
+  }
+  .shots figcaption{color:var(--dim);font-size:12px;text-align:center;margin-top:6px}
+  section{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:18px 16px;margin-top:16px;
+  }
+  section h2{font-size:19px;margin:0 0 4px;display:flex;align-items:center;gap:8px}
+  section p.sub{margin:0 0 14px;color:var(--dim);font-size:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    display:inline-flex;align-items:center;gap:6px;
+    background:rgba(255,255,255,.09);border:1px solid var(--line);
+    border-radius:999px;padding:8px 13px;font-size:14px;white-space:nowrap;
+  }
+  .chip b{font-weight:700}
+  .ai{background:linear-gradient(135deg,rgba(124,92,255,.28),rgba(76,201,240,.18))}
+  .footer{text-align:center;color:var(--dim);font-size:13px;margin-top:26px}
+  .footer a{color:#9fd6ff;text-decoration:none}
+  @media (max-width:360px){ h1{font-size:26px} .chip{font-size:13px;padding:7px 11px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">م</div>
+    <h1>ميدو — مساعدك الذكي</h1>
+    <p class="tag">بوت على تيليجرام تجاوبه في أي وقت: مساعد ذكي، وقسم للطالب، وخدمات يومية.. كله في مكان واحد.</p>
+    <a class="cta" href="https://t.me/ahmed_samy_ai_bot" rel="noopener">افتح البوت على تيليجرام</a>
+    <p class="hint">@ahmed_samy_ai_bot</p>
+  </header>
+
+  <div class="shots">
+    <figure>
+      <img src="mido-menu.jpg" alt="شاشة بوت ميدو الرئيسية: مساعد ذكي، قسم الطالب، خدمات أخرى" width="738" height="1600" loading="lazy">
+      <figcaption>القائمة الرئيسية</figcaption>
+    </figure>
+    <figure>
+      <img src="mido-student.jpg" alt="قسم الطالب في بوت ميدو: تلخيص محاضرات، جدول مذاكرة، عداد الامتحانات" width="738" height="1600" loading="lazy">
+      <figcaption>قسم الطالب</figcaption>
+    </figure>
+  </div>
+
+  <section class="ai">
+    <h2>🤖 مساعد ذكي</h2>
+    <p class="sub">تكتب سؤالك في أي وقت، وميدو يجاوبك ويشرحلك.</p>
+    <div class="chips">
+      <span class="chip">✍️ اكتب سؤالك في الشات</span>
+      <span class="chip">💬 محادثة جديدة</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>🎓 قسم الطالب</h2>
+    <p class="sub">أدوات للمذاكرة والامتحانات، من ثانوية عامة لبكالوريا.</p>
+    <div class="chips">
+      <span class="chip">📚 تلخيص محاضرات</span>
+      <span class="chip">🎙️ تفريغ صوت</span>
+      <span class="chip">⏳ عداد الامتحانات</span>
+      <span class="chip">🔢 حاسبة المجموع</span>
+      <span class="chip">🗓️ جدول مذاكرة</span>
+      <span class="chip">🔍 مراجعة سريعة</span>
+      <span class="chip">🔢 حاسبة علمية</span>
+      <span class="chip">✍️ تصحيح إملائي</span>
+      <span class="chip">📏 تحويل وحدات</span>
+      <span class="chip">💡 معلومة اليوم</span>
+      <span class="chip">📝 امتحانات تدريبية</span>
+      <span class="chip">📌 نصيحة مذاكرة</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>🧰 خدمات أخرى</h2>
+    <p class="sub">أدوات سريعة للاستخدام اليومي.</p>
+    <div class="chips">
+      <span class="chip">💱 أسعار العملات</span>
+      <span class="chip">🌤️ حالة الطقس</span>
+      <span class="chip">📰 آخر الأخبار</span>
+      <span class="chip">🪙 العملات الرقمية</span>
+      <span class="chip">🌐 ترجمة</span>
+      <span class="chip">📖 ويكيبيديا</span>
+      <span class="chip">⬛ إنشاء QR</span>
+      <span class="chip">🔗 اختصار رابط</span>
+      <span class="chip">📱 رابط واتساب</span>
+      <span class="chip">🔢 حساب العمر</span>
+      <span class="chip">🆔 ايدي حسابك</span>
+      <span class="chip">🎨 صورة بالذكاء الاصطناعي</span>
+      <span class="chip">🖼️ خلفية عشوائية</span>
+      <span class="chip">🌍 معلومات دومين</span>
+      <span class="chip">▶️ معلومات يوتيوب</span>
+      <span class="chip">⚽ ماتشات النهاردة</span>
+      <span class="chip">🎙️ نص لصوت</span>
+      <span class="chip">📧 بريد مؤقت</span>
+      <span class="chip">🖼️ صور لـ PDF</span>
+      <span class="chip">📄 استخراج نص مقال</span>
+      <span class="chip">💊 معلومات دواء</span>
+      <span class="chip">💱 تحويل عملة</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>👋 على طول تحت أمرك</h2>
+    <p class="sub">أزرار موجودة في البوت دايمًا.</p>
+    <div class="chips">
+      <span class="chip">💬 محادثة جديدة</span>
+      <span class="chip">ℹ️ مساعدة</span>
+      <span class="chip">📢 الجروب</span>
+      <span class="chip">👤 تواصل مع المالك</span>
+    </div>
+  </section>
+
+  <a class="cta" href="https://t.me/ahmed_samy_ai_bot" rel="noopener">جرّب ميدو دلوقتي</a>
+
+  <p class="footer">ميدو — بوت تيليجرام من <a href="https://ahmed-samy-d6c.pages.dev/" rel="noopener">أحمد سامي</a></p>
+
+</div>
+</body>
+</html>
